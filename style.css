@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Sora", sans-serif;
+}
+.outer{
+    width: 368px;
+    height: auto;
+    /* border: 2px solid black; */
+    border-radius: 16px;
+    margin: 164px auto auto auto;
+    /* padding: 16px; */
+    box-shadow: 8px 8px 20px 0px rgba(85, 85, 85, 0.08);
+}
+.img{
+    width: 336px;
+    height: 152px;
+
+}
+.img img{
+     border-radius: 16px;
+}
+.des{
+    background-color: #F2EAFD;
+    color: #7C19EE;
+    padding: 6px 16px;
+    display: inline-block;
+    border-radius: 16px;
+    margin-top:16px;
+    font-size: 10px;
+}
+.text{
+    margin-bottom: 20px;
+}
+.text p{
+    color:#394150;
+    font-size: 14px;
+}
+.text h2{
+    font-size: 18px;
+    margin: 15px 0px 5px 0px;
+}
+.line{
+    height: 1px;
+    width: 100%;
+    background-color:#E5EAF0;
+    padding: 0 -16px;
+}
+.pad{
+    padding: 16px 20px 0 16px;
+}
+.foot{
+    padding: 20px 16px 20px 16px;
+    font-size: 12px;
+    color: #394150;
+}
